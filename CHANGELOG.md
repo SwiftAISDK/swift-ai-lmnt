@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0
+## 1.1.1
 
-- Empty language is omitted, an empty format no longer warns and a settings `X-Api-Key` header overrides the key.
-  Compatibility: Source-compatible; changes are additive. Request bodies, results, warnings and errors change to match the reviewed upstream package.
+- Align the Swift package dependency with the core 2.0.0 realtime event API.
+  Compatibility: Requires SwiftAI core 2.0.0 for a compatible dependency graph.

@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-lmnt",
-  "version": "1.1.0",
-  "releaseID": "upstream-parity-20261116",
+  "version": "1.1.1",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "1c457dea36be42376a6853aecd5c48ffc4942178",
-    "baseCommit": "1c457dea36be42376a6853aecd5c48ffc4942178",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "d7b8f52add7828d7e9ed20418fe072e7db03e75483a168bb7f5c34e9d2a04a13"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.1.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "upstream-parity-20261116",
-      "notes": "Empty language is omitted, an empty format no longer warns and a settings `X-Api-Key` header overrides the key.",
-      "compatibility": "Source-compatible; changes are additive. Request bodies, results, warnings and errors change to match the reviewed upstream package."
+      "id": "weekly-upstream-20261226",
+      "notes": "Align the Swift package dependency with the core 2.0.0 realtime event API.",
+      "compatibility": "Requires SwiftAI core 2.0.0 for a compatible dependency graph."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-lmnt",
